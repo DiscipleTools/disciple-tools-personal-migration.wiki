@@ -1,4 +1,3 @@
-
 # Disciple Tools - Personal Migration
 
 Allow users to migrate their contacts and groups to another Disciple Tools system. This plugin adds a section to the
@@ -44,3 +43,14 @@ in the [Discussions](https://github.com/DiscipleTools/disciple-tools-personal-mi
 code contributions are welcome using the [Pull Request](https://github.com/DiscipleTools/disciple-tools-personal-migration/pulls)
 system for git. For a more details on contribution see the
 [contribution guidelines](https://github.com/DiscipleTools/disciple-tools-personal-migration/blob/master/CONTRIBUTING.md).
+
+
+## Screenshots
+Import Tile Added to Settings Page
+![screenshot](documentation/tile-screen.png)
+
+Screen to Import URL and Begin Migration
+![screenshot](documentation/import-url-screen.png)
+
+Processing Page as Records are copied between systems
+![screenshot](documentation/import-screen.png)
